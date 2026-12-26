@@ -53,18 +53,6 @@ imágenes de tres categorías de Caltech101 (*airplanes*, *car_side*, *Motorbike
 descriptores **SIFT**, construcción del vocabulario visual con **k-means**, representación de cada
 imagen como histograma normalizado y clasificación con **SVM** y **Random Forest**, comparando
 distintos tamaños de vocabulario (k = 50, 200, 500).
-
----
-
-## Requisitos
-
-Los notebooks se ejecutaron con Python 3 y las siguientes bibliotecas:
-
-```
 numpy pandas matplotlib seaborn scipy scikit-learn imbalanced-learn
 opencv-python torch torchvision ucimlrepo
-```
-
-Los conjuntos de datos se descargan automáticamente al ejecutar cada notebook (OpenML, UCI,
-scikit-learn y torchvision). En la P5, Caltech101 se descarga en `data/`, carpeta que no se incluye
-en el repositorio.
+``
