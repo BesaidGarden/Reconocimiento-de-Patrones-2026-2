@@ -68,8 +68,3 @@ opencv-python torch torchvision ucimlrepo
 Los conjuntos de datos se descargan automáticamente al ejecutar cada notebook (OpenML, UCI,
 scikit-learn y torchvision). En la P5, Caltech101 se descarga en `data/`, carpeta que no se incluye
 en el repositorio.
-
----
-
-## Autor
-* **Besaid** - [BesaidGarden](https://github.com/BesaidGarden)
