@@ -53,6 +53,11 @@ imágenes de tres categorías de Caltech101 (*airplanes*, *car_side*, *Motorbike
 descriptores **SIFT**, construcción del vocabulario visual con **k-means**, representación de cada
 imagen como histograma normalizado y clasificación con **SVM** y **Random Forest**, comparando
 distintos tamaños de vocabulario (k = 50, 200, 500).
-numpy pandas matplotlib seaborn scipy scikit-learn imbalanced-learn
-opencv-python torch torchvision ucimlrepo
-``
+
+---
+
+### Autor
+
+* Pérez Aguiar Oropeza Gabriel Emiliano
+
+
