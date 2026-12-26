@@ -1,0 +1,13 @@
+# Datasets descargados automáticamente (p. ej. Caltech101 en P5, ~150 MB)
+data/
+__MACOSX/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Sistema
+.DS_Store
